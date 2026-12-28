@@ -1,0 +1,53 @@
+# Arduino / ESP32 build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+*.d
+*.o
+*.a
+*.su
+*.lst
+*.cpp.old
+*.ino.orig
+arduino_secrets.h
+.arduino15/
+Arduino15/
+libraries/
+hardware/espressif/
+
+# PlatformIO (if the sketch is ever moved over)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+.AppleDouble
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# OS / misc
+*.log
+*.tmp
+*.bak
+__pycache__/
